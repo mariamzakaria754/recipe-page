@@ -1,0 +1,385 @@
+:root {
+<<<<<<< HEAD
+=======
+  /* ========== Colors ========== */
+>>>>>>> 1da76fd (update styles and add css variables)
+  --color-bg: hsl(30, 54%, 90%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-text-dark: hsl(24, 5%, 18%);
+  --color-primary: hsl(14, 45%, 36%);
+  --color-accent: hsl(332, 51%, 32%);
+  --color-soft-pink: hsl(330, 100%, 98%);
+  --color-border-light: rgba(0, 0, 0, 0.1);
+  --color-gray: #ddd;
+  --color-link: hsl(228, 45%, 44%);
+
+<<<<<<< HEAD
+  --font-main: 'Readex Pro', sans-serif;
+  --font-heading: 'Young Serif', serif;
+
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+=======
+  /* ========== Fonts ========== */
+  --font-main: 'Readex Pro', sans-serif;
+  --font-heading: 'Young Serif', serif;
+
+  /* ========== Font Weights ========== */
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  /* ========== Font Sizes (REM ONLY) ========== */
+>>>>>>> 1da76fd (update styles and add css variables)
+  --font-size-60: 6rem;
+  --font-size-55: 5.5rem;
+  --font-size-45: 4.5rem;
+  --font-size-38: 3.8rem;
+<<<<<<< HEAD
+  --font-size-32: 3.2rem;
+  --font-size-30: 3rem;
+  --font-size-25: 2.5rem;
+  --font-size-21: 2.1rem;
+  --font-size-18: 1.8rem;
+  --font-size-10: 1rem;
+  --font-size-24: 2.4rem;
+
+=======
+  --font-size-30: 3rem;
+  --font-size-25: 2.5rem;
+  --font-size-21: 2.1rem;
+  --font-size-10: 1rem;
+  --font-size-24: 2.4rem;
+
+  /* ========== Radius ========== */
+>>>>>>> 1da76fd (update styles and add css variables)
+  --default-radius: 1rem;
+}
+
+/* ================= RESET ================= */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+  text-decoration: none;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style-type: square;
+  list-style-position: outside;
+}
+
+/* ================= BASE ================= */
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+<<<<<<< HEAD
+  font-size: var(--font-size-18);
+  font-family: var(--font-main);
+  line-height: 1.6;
+=======
+  font-size: var(--font-size-25);
+  font-family: var(--font-main);
+  line-height: 1.5;
+>>>>>>> 1da76fd (update styles and add css variables)
+  background-color: var(--color-bg);
+  font-weight: var(--font-weight-regular);
+  letter-spacing: 0.05rem;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+  background-color: var(--color-white);
+<<<<<<< HEAD
+  max-width: 95rem;
+  width: 100%;
+=======
+  max-width: 100%;
+  width: 95rem;
+>>>>>>> 1da76fd (update styles and add css variables)
+  margin: 10rem auto;
+  padding: 4rem 4rem 0 4rem;
+  border-radius: var(--default-radius);
+  color: var(--color-text-dark);
+}
+
+<<<<<<< HEAD
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+  .container {
+    margin: 5rem auto;
+    padding: 3rem 3rem 0 3rem;
+    width: 90%;
+  }
+
+  .h1-heading {
+    font-size: var(--font-size-45);
+  }
+
+  .h2-heading {
+    font-size: var(--font-size-45);
+  }
+
+  .preparation-card {
+    padding: 3.5rem;
+  }
+
+  .header,
+  .recipe-preparation {
+    padding: 0 2rem;
+  }
+}
+
+/* ================= MOBILE ================= */
+=======
+>>>>>>> 1da76fd (update styles and add css variables)
+@media (max-width: 768px) {
+  .container {
+    margin: 0 auto;
+    padding: 0;
+    border-radius: 0;
+<<<<<<< HEAD
+    width: 100%;
+  }
+
+  .recipe-img {
+    border-radius: 0;
+  }
+
+  .header,
+  .recipe-preparation {
+    padding: 0 2.5rem;
+  }
+
+  .h1-heading {
+    font-size: var(--font-size-38);
+    margin: 1.5rem 0;
+  }
+
+  .h2-heading {
+    font-size: var(--font-size-30);
+    margin: 2.5rem 0 1.5rem;
+  }
+
+  .h3-heading {
+    font-size: var(--font-size-25);
+  }
+
+  .preparation-card {
+    padding: 2.5rem;
+    margin-top: 3rem;
+  }
+
+  .preparation-lists {
+    padding-left: 2rem;
+  }
+
+  .preparation-list {
+    padding: 0.8rem 1rem;
+  }
+
+  .ingredients-lists {
+    margin: 2.5rem 0;
+  }
+
+  .ingredients-list {
+    font-size: var(--font-size-18);
+    margin-bottom: 1.5rem;
+  }
+
+  .instructions-lists {
+    padding-left: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .instructions-list {
+    font-size: var(--font-size-18);
+    padding: 1.5rem 1rem;
+  }
+
+  .row {
+    justify-content: space-between;
+    padding: 0 1rem;
+  }
+
+  .word {
+    padding: 2rem 1rem;
+  }
+
+  body {
+    font-size: var(--font-size-18);
+=======
+>>>>>>> 1da76fd (update styles and add css variables)
+  }
+}
+
+/* ================= IMAGE ================= */
+
+.recipe-img {
+  height: auto;
+  max-width: 100%;
+  border-radius: var(--default-radius);
+  object-fit: cover;
+}
+
+<<<<<<< HEAD
+=======
+@media (max-width: 768px) {
+  .recipe-img {
+    border-radius: 0;
+  }
+}
+
+>>>>>>> 1da76fd (update styles and add css variables)
+/* ================= HEADERS ================= */
+
+.h1-heading {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-55);
+  margin: 2rem 0;
+  font-family: var(--font-heading);
+}
+
+.h2-heading {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-60);
+  margin: 3.5rem 0 2rem;
+  font-family: var(--font-heading);
+}
+
+.h3-heading {
+  color: var(--color-accent);
+  font-family: var(--font-main);
+  font-size: var(--font-size-30);
+  margin-bottom: 2rem;
+}
+
+/* ================= HEADER ================= */
+
+.header,
+.recipe-preparation {
+  padding: 0 4rem;
+}
+
+/* ================= PREPARATION ================= */
+
+.preparation-card {
+  background-color: var(--color-soft-pink);
+  margin-top: 5rem;
+  padding: 5rem;
+  border-radius: var(--default-radius);
+}
+
+.preparation-lists {
+  padding-left: 4rem;
+}
+
+.preparation-list {
+  margin-bottom: 1rem;
+  padding: 1rem 2rem;
+}
+
+.span {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-32);
+}
+
+/* ================= INGREDIENTS ================= */
+
+.ingredients-lists {
+  margin: 3.5rem 0;
+}
+
+.ingredients-list {
+  padding-left: 1.8rem;
+  font-size: var(--font-size-21);
+  margin-bottom: 2rem;
+}
+
+hr {
+  border: none;
+  height: 0.1rem;
+  background-color: var(--color-border-light);
+}
+
+/* ================= INSTRUCTIONS ================= */
+
+.instructions-lists {
+  margin-bottom: 4rem;
+  padding-left: 3.5rem;
+}
+
+.instructions-list {
+  list-style-position: outside;
+  font-size: var(--font-size-25);
+  padding: 2rem;
+}
+
+.instructions-list::marker {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+/* ================= NUTRITION ================= */
+
+.nutrition-table {
+  margin: 2rem 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-bottom: 0.2rem solid var(--color-gray);
+  text-align: center;
+}
+
+<<<<<<< HEAD
+.row:last-child {
+=======
+.row:nth-of-type(4) {
+>>>>>>> 1da76fd (update styles and add css variables)
+  border-bottom: 0;
+}
+
+.word {
+  padding: 2.5rem;
+}
+
+.value {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  padding: 0.7rem;
+  margin-top: 1rem;
+  font-size: var(--font-size-10);
+  text-align: center;
+}
+
+.attribution a {
+  color: var(--color-link);
+}
